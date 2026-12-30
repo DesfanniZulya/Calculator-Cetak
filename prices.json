@@ -1,0 +1,2761 @@
+{
+  "papers": [
+    {
+      "keyword": "Hvs",
+      "name": "HVS 80 gsm",
+      "size": "32.5x48.7",
+      "oneSmall": 6000.0,
+      "oneLarge": 5500.0,
+      "twoSmall": 9000.0,
+      "twoLarge": 8500.0
+    },
+    {
+      "keyword": "ap120,120",
+      "name": "Artpaper 120",
+      "size": "32.5x48.7",
+      "oneSmall": 6000.0,
+      "oneLarge": 5500.0,
+      "twoSmall": 9000.0,
+      "twoLarge": 8500.0
+    },
+    {
+      "keyword": "ap150,150",
+      "name": "Artpaper 150",
+      "size": "32.5x48.7",
+      "oneSmall": 6000.0,
+      "oneLarge": 5500.0,
+      "twoSmall": 9000.0,
+      "twoLarge": 8500.0
+    },
+    {
+      "keyword": "ac190,190",
+      "name": "Art Carton 190",
+      "size": "32.5x48.7",
+      "oneSmall": 6000.0,
+      "oneLarge": 5500.0,
+      "twoSmall": 9000.0,
+      "twoLarge": 8500.0
+    },
+    {
+      "keyword": "ac210,210",
+      "name": "Art Carton 210",
+      "size": "32.5x48.7",
+      "oneSmall": 6000.0,
+      "oneLarge": 5500.0,
+      "twoSmall": 9000.0,
+      "twoLarge": 8500.0
+    },
+    {
+      "keyword": "ac230,230",
+      "name": "Art Carton 230",
+      "size": "32.5x48.7",
+      "oneSmall": 6000.0,
+      "oneLarge": 5500.0,
+      "twoSmall": 9000.0,
+      "twoLarge": 8500.0
+    },
+    {
+      "keyword": "ac260,260",
+      "name": "Art Carton 260",
+      "size": "32.5x48.7",
+      "oneSmall": 6000.0,
+      "oneLarge": 5500.0,
+      "twoSmall": 9000.0,
+      "twoLarge": 8500.0
+    },
+    {
+      "keyword": "ac310,310",
+      "name": "Art Carton 310",
+      "size": "32.5x48.7",
+      "oneSmall": 6000.0,
+      "oneLarge": 5500.0,
+      "twoSmall": 9000.0,
+      "twoLarge": 8500.0
+    },
+    {
+      "keyword": "svg",
+      "name": "Stciker Vinil Glossy",
+      "size": "32.5x48.5",
+      "oneSmall": 10800.0,
+      "oneLarge": 10800.0,
+      "twoSmall": null,
+      "twoLarge": null
+    },
+    {
+      "keyword": "svm",
+      "name": "Stciker Vinil mate",
+      "size": "32.5x48.5",
+      "oneSmall": 10800.0,
+      "oneLarge": 10800.0,
+      "twoSmall": null,
+      "twoLarge": null
+    },
+    {
+      "keyword": "svt",
+      "name": "Stciker Vinil Transparan",
+      "size": "32.5x48.5",
+      "oneSmall": 10800.0,
+      "oneLarge": 10800.0,
+      "twoSmall": null,
+      "twoLarge": null
+    },
+    {
+      "keyword": "scg",
+      "name": "Stciker Cromo glossy",
+      "size": "32.5x48.5",
+      "oneSmall": 7300.0,
+      "oneLarge": 6800.0,
+      "twoSmall": null,
+      "twoLarge": null
+    },
+    {
+      "keyword": "scm",
+      "name": "Stciker Cromo mate",
+      "size": "32.5x48.5",
+      "oneSmall": 7300.0,
+      "oneLarge": 6800.0,
+      "twoSmall": null,
+      "twoLarge": null
+    },
+    {
+      "keyword": "longpaper",
+      "name": "Long Paper",
+      "size": "65x32.5",
+      "oneSmall": 8300.0,
+      "oneLarge": 7800.0,
+      "twoSmall": null,
+      "twoLarge": null
+    },
+    {
+      "keyword": "Tik",
+      "name": "Karton Tik",
+      "size": "32.5x46.5",
+      "oneSmall": 6900.0,
+      "oneLarge": 6900.0,
+      "twoSmall": 9000.0,
+      "twoLarge": 8500.0
+    },
+    {
+      "keyword": "Linen",
+      "name": "Linen",
+      "size": "32.5x46.5",
+      "oneSmall": 7400.0,
+      "oneLarge": 7400.0,
+      "twoSmall": 9000.0,
+      "twoLarge": 8500.0
+    }
+  ],
+  "finishing": [
+    {
+      "name": "Laminasi Doff",
+      "category": "Finishing",
+      "detail": "Laminasi tidak mengkilap",
+      "price": 1000.0,
+      "unit": "Per sisi",
+      "size": "<50cm",
+      "minimum": "10 Lembar",
+      "note": "Minimal laminasi Rp.10.000",
+      "keyword": "doff,dof,dove,laminasi,laminating",
+      "status": "Aktif"
+    },
+    {
+      "name": "Laminasi Glossy",
+      "category": "Finishing",
+      "detail": "Laminasi mengkilap",
+      "price": 1000.0,
+      "unit": "Per sisi",
+      "size": "<50cm",
+      "minimum": "10 lembar",
+      "note": "Minimal laminasi Rp.10.000",
+      "keyword": "glossy,kilek,mengkilap,laminasi,laminating",
+      "status": "Aktif"
+    },
+    {
+      "name": "Laminasi Doff",
+      "category": "Finishing",
+      "detail": "Laminasi tidak mengkilap",
+      "price": 2000.0,
+      "unit": "Per sisi",
+      "size": ">50cm",
+      "minimum": "5 Lembar",
+      "note": "Minimal laminasi Rp.10.000",
+      "keyword": "doff,dof,dove,laminasi,laminating",
+      "status": "Aktif"
+    },
+    {
+      "name": "Laminasi Glossy",
+      "category": "Finishing",
+      "detail": "Laminasi mengkilap",
+      "price": 2000.0,
+      "unit": "Per sisi",
+      "size": ">50cm",
+      "minimum": "5 lembar",
+      "note": "Minimal laminasi Rp.10.000",
+      "keyword": "glossy,kilek,mengkilap,laminasi,laminating",
+      "status": "Aktif"
+    },
+    {
+      "name": "Kaki Kalender Meja",
+      "category": "Finishing",
+      "detail": "Landscape hitam/dongker",
+      "price": 8000.0,
+      "unit": "Per kalender",
+      "size": "",
+      "minimum": "-",
+      "note": "Harga belum termasuk spiral",
+      "keyword": "dudukan,kedudukan,kaki kalender,kalender meja",
+      "status": "Aktif"
+    },
+    {
+      "name": "Kaki Kalender Meja",
+      "category": "Finishing",
+      "detail": "Portrait hitam/dongker",
+      "price": 8000.0,
+      "unit": "Per kalender",
+      "size": "",
+      "minimum": "-",
+      "note": "Harga belum termasuk spiral",
+      "keyword": "dudukan,kedudukan,kaki kalender,kalender meja",
+      "status": "Aktif"
+    },
+    {
+      "name": "Jepit Seng Kalender",
+      "category": "Finishing",
+      "detail": "Seng kalender dinding",
+      "price": 1000.0,
+      "unit": "Per kalender",
+      "size": "",
+      "minimum": "-",
+      "note": "Harga tergantung ukuran dan jumlah",
+      "keyword": "kaleng,seng,kalender dinding,plat",
+      "status": "Aktif"
+    },
+    {
+      "name": "Hanger",
+      "category": "Finishing",
+      "detail": "Hanger kalender dinding",
+      "price": 2000.0,
+      "unit": "Per kalender",
+      "size": "",
+      "minimum": "-",
+      "note": "Harga tergantung ukuran dan jumlah",
+      "keyword": "hanger,gantungan,kalender gantung",
+      "status": "Aktif"
+    },
+    {
+      "name": "Jilid Spiral",
+      "category": "Finishing",
+      "detail": "Jilid spiral semua ukuran",
+      "price": 5000.0,
+      "unit": "Per buku",
+      "size": "",
+      "minimum": "-",
+      "note": "Harga semua ukuran, maksimal tebal 1,3 cm",
+      "keyword": "spiral,jilid spiral,jilid buku spiral",
+      "status": "Aktif"
+    },
+    {
+      "name": "Cutting Sticker",
+      "category": "Finishing",
+      "detail": "Area cutting 31x43 cm",
+      "price": 5000.0,
+      "unit": "Per lembar",
+      "size": "",
+      "minimum": "-",
+      "note": "Konfirmasi apakah dikupas putihnya atau tidak",
+      "keyword": "cutting,cutting sticker,stiker cutting",
+      "status": "Aktif"
+    },
+    {
+      "name": "Cetak Bahan Sendiri",
+      "category": "Finishing",
+      "detail": "Area cetak kurang dari 50 cm",
+      "price": 1500.0,
+      "unit": "Per lembar",
+      "size": "<50cm",
+      "minimum": "-",
+      "note": "Harga 2 sisi = 2x harga 1 sisi",
+      "keyword": "cetak bahan sendiri,pakai bahan sendiri,bahan surang",
+      "status": "Aktif"
+    },
+    {
+      "name": "Cetak Bahan Sendiri",
+      "category": "Finishing",
+      "detail": "Area cetak lebih dari 50 cm",
+      "price": 3000.0,
+      "unit": "Per lembar",
+      "size": ">50cm",
+      "minimum": "-",
+      "note": "Harga 2 sisi = 2x harga 1 sisi",
+      "keyword": "cetak bahan sendiri,pakai bahan sendiri,bahan surang",
+      "status": "Aktif"
+    },
+    {
+      "name": "Lem Panas",
+      "category": "Finishing",
+      "detail": "Lem punggung ukuran A4",
+      "price": 10000.0,
+      "unit": "Per buku",
+      "size": "",
+      "minimum": "120000.0",
+      "note": "",
+      "keyword": "lem panas a4,lem punggung a4,jilid lem a4,perfect binding a4",
+      "status": ""
+    },
+    {
+      "name": "Lem Panas",
+      "category": "Finishing",
+      "detail": "Lem punggung ukuran A3",
+      "price": 10000.0,
+      "unit": "Per buku",
+      "size": "",
+      "minimum": "120000.0",
+      "note": "",
+      "keyword": "lem panas a3,lem punggung a3,jilid lem a3,perfect binding a3",
+      "status": ""
+    },
+    {
+      "name": "Lem Panas",
+      "category": "Finishing",
+      "detail": "Lem punggung ukuran A5",
+      "price": 10000.0,
+      "unit": "Per buku",
+      "size": "",
+      "minimum": "120000.0",
+      "note": "",
+      "keyword": "lem panas a5,lem punggung a5,jilid lem a5,perfect binding a5",
+      "status": ""
+    },
+    {
+      "name": "Lem Panas",
+      "category": "Finishing",
+      "detail": "Lem punggung ukuran A6",
+      "price": 10000.0,
+      "unit": "Per buku",
+      "size": "",
+      "minimum": "120000.0",
+      "note": "",
+      "keyword": "lem panas a6,lem punggung a6,jilid lem a6,perfect binding a6",
+      "status": ""
+    },
+    {
+      "name": "Upah Potong Kertas",
+      "category": "Finishing",
+      "detail": "Potong dengan mesin Polar",
+      "price": 10000.0,
+      "unit": "Per pesanan",
+      "size": "Semua ukuran",
+      "minimum": "10000.0",
+      "note": "1–100 lembar; harga naik sesuai pekerjaan",
+      "keyword": "upah potong,potong kertas,jasa potong,mesin polar,polar",
+      "status": "Aktif"
+    }
+  ],
+  "cuts": [
+    {
+      "kind": "Buku/Modul",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "1-100 PCS",
+      "price": 10000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "101-500 PCS",
+      "price": 20000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "501-1000 PCS",
+      "price": 30000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 PCS",
+      "price": 10000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 PCS",
+      "price": 20000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 PCS",
+      "price": 30000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "1-100 PCS",
+      "price": 10000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "101-500 PCS",
+      "price": 20000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "501-1000 PCS",
+      "price": 30000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 PCS",
+      "price": 10000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 PCS",
+      "price": 20000.0
+    },
+    {
+      "kind": "Buku/Modul",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 PCS",
+      "price": 30000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Booklet/Katalog",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Cover Buku/Modul",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Company Profile",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Company Profile",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Company Profile",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Company Profile",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Company Profile",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Company Profile",
+      "size": "B5 (17,6 x 25 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Company Profile",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Company Profile",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Company Profile",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Photobook",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Photobook",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Photobook",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Photobook",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Photobook",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Photobook",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Photobook",
+      "size": "20 x 20 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Photobook",
+      "size": "20 x 20 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Photobook",
+      "size": "20 x 20 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Nama",
+      "size": "9 x 5,5 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Nama",
+      "size": "9 x 5,5 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Nama",
+      "size": "9 x 5,5 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Nama",
+      "size": "8,5 x 5,5 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Nama",
+      "size": "8,5 x 5,5 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Nama",
+      "size": "8,5 x 5,5 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Ucapan",
+      "size": "10 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Ucapan",
+      "size": "10 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Ucapan",
+      "size": "10 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Ucapan",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Ucapan",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Ucapan",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Ucapan",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Ucapan",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Ucapan",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Pos",
+      "size": "10 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Pos",
+      "size": "10 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Pos",
+      "size": "10 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Pos",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Pos",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Pos",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "10 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "10 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "10 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "12 x 18 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "12 x 18 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "12 x 18 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "15 x 21 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "15 x 21 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Undangan",
+      "size": "15 x 21 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "ID Card/Kartu Pelajar/Member",
+      "size": "8,6 x 5,4 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "ID Card/Kartu Pelajar/Member",
+      "size": "8,6 x 5,4 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "ID Card/Kartu Pelajar/Member",
+      "size": "8,6 x 5,4 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Name Tag",
+      "size": "9 x 5,5 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Name Tag",
+      "size": "9 x 5,5 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Name Tag",
+      "size": "9 x 5,5 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Name Tag",
+      "size": "10 x 7 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Name Tag",
+      "size": "10 x 7 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Name Tag",
+      "size": "10 x 7 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Garansi",
+      "size": "9 x 5,5 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Garansi",
+      "size": "9 x 5,5 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Garansi",
+      "size": "9 x 5,5 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Garansi",
+      "size": "10 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Garansi",
+      "size": "10 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Garansi",
+      "size": "10 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Terima Kasih",
+      "size": "9 x 5,5 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Terima Kasih",
+      "size": "9 x 5,5 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Terima Kasih",
+      "size": "9 x 5,5 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Terima Kasih",
+      "size": "10 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Terima Kasih",
+      "size": "10 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Terima Kasih",
+      "size": "10 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Loyalti/Stamp",
+      "size": "9 x 5,5 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Loyalti/Stamp",
+      "size": "9 x 5,5 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Loyalti/Stamp",
+      "size": "9 x 5,5 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Loyalti/Stamp",
+      "size": "10 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Loyalti/Stamp",
+      "size": "10 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Loyalti/Stamp",
+      "size": "10 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Brosur/Leaflet",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Flyer",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Flyer",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Flyer",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Flyer",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Flyer",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Flyer",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Flyer",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Flyer",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Flyer",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Poster",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Poster",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Poster",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Poster",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Poster",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Poster",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Poster",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Poster",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Poster",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Sertifikat/Piagam",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Sertifikat/Piagam",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Sertifikat/Piagam",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Sertifikat/Piagam",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Sertifikat/Piagam",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Sertifikat/Piagam",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Menu",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Menu",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Menu",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Menu",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Menu",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Menu",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Menu",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Menu",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Menu",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Daftar Harga/Price List",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Daftar Harga/Price List",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Daftar Harga/Price List",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Daftar Harga/Price List",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Daftar Harga/Price List",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Daftar Harga/Price List",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Daftar Harga/Price List",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Daftar Harga/Price List",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Daftar Harga/Price List",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Voucher",
+      "size": "5 x 10 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Voucher",
+      "size": "5 x 10 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Voucher",
+      "size": "5 x 10 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Voucher",
+      "size": "5,5 x 9 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Voucher",
+      "size": "5,5 x 9 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Voucher",
+      "size": "5,5 x 9 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Voucher",
+      "size": "7 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Voucher",
+      "size": "7 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Voucher",
+      "size": "7 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Tiket/Kupon",
+      "size": "5 x 10 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Tiket/Kupon",
+      "size": "5 x 10 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Tiket/Kupon",
+      "size": "5 x 10 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Tiket/Kupon",
+      "size": "5 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Tiket/Kupon",
+      "size": "5 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Tiket/Kupon",
+      "size": "5 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Tiket/Kupon",
+      "size": "7 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Tiket/Kupon",
+      "size": "7 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Tiket/Kupon",
+      "size": "7 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Antrian",
+      "size": "5 x 10 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Antrian",
+      "size": "5 x 10 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Antrian",
+      "size": "5 x 10 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kartu Antrian",
+      "size": "5 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kartu Antrian",
+      "size": "5 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kartu Antrian",
+      "size": "5 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Hang Tag",
+      "size": "5 x 9 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Hang Tag",
+      "size": "5 x 9 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Hang Tag",
+      "size": "5 x 9 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Hang Tag",
+      "size": "5 x 10 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Hang Tag",
+      "size": "5 x 10 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Hang Tag",
+      "size": "5 x 10 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Hang Tag",
+      "size": "6 x 12 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Hang Tag",
+      "size": "6 x 12 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Hang Tag",
+      "size": "6 x 12 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Label Produk",
+      "size": "5 x 5 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Label Produk",
+      "size": "5 x 5 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Label Produk",
+      "size": "5 x 5 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Label Produk",
+      "size": "5 x 10 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Label Produk",
+      "size": "5 x 10 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Label Produk",
+      "size": "5 x 10 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Label Produk",
+      "size": "7 x 10 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Label Produk",
+      "size": "7 x 10 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Label Produk",
+      "size": "7 x 10 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Label Buku Sekolah",
+      "size": "5 x 8 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Label Buku Sekolah",
+      "size": "5 x 8 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Label Buku Sekolah",
+      "size": "5 x 8 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Label Buku Sekolah",
+      "size": "6 x 9 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Label Buku Sekolah",
+      "size": "6 x 9 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Label Buku Sekolah",
+      "size": "6 x 9 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Label Buku Sekolah",
+      "size": "7 x 10 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Label Buku Sekolah",
+      "size": "7 x 10 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Label Buku Sekolah",
+      "size": "7 x 10 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "5 x 5 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "5 x 5 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "5 x 5 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "7 x 7 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "7 x 7 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "7 x 7 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "10 x 10 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "10 x 10 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "10 x 10 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "Custom (maks. 31 x 43 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "Custom (maks. 31 x 43 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Stiker",
+      "size": "Custom (maks. 31 x 43 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kalender Meja",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kalender Meja",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kalender Meja",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kalender Meja",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kalender Meja",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kalender Meja",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kalender Dinding",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kalender Dinding",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kalender Dinding",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kalender Dinding",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kalender Dinding",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kalender Dinding",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kalender Dinding",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kalender Dinding",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kalender Dinding",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kalender Poster",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kalender Poster",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kalender Poster",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kalender Poster",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kalender Poster",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kalender Poster",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kop Surat",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kop Surat",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kop Surat",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kop Surat",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kop Surat",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kop Surat",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Amplop",
+      "size": "DL (11 x 22 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Amplop",
+      "size": "DL (11 x 22 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Amplop",
+      "size": "DL (11 x 22 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Amplop",
+      "size": "C5 (16,2 x 22,9 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Amplop",
+      "size": "C5 (16,2 x 22,9 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Amplop",
+      "size": "C5 (16,2 x 22,9 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Amplop",
+      "size": "C4 (22,9 x 32,4 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Amplop",
+      "size": "C4 (22,9 x 32,4 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Amplop",
+      "size": "C4 (22,9 x 32,4 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Faktur 1 Rim",
+      "size": "1/3 F4 (11 x 21,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Faktur 1 Rim",
+      "size": "1/3 F4 (11 x 21,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Faktur 1 Rim",
+      "size": "1/3 F4 (11 x 21,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Faktur 1 Rim",
+      "size": "1/2 F4 (16,5 x 21,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Faktur 1 Rim",
+      "size": "1/2 F4 (16,5 x 21,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Faktur 1 Rim",
+      "size": "1/2 F4 (16,5 x 21,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Faktur 1 Rim",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Faktur 1 Rim",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Faktur 1 Rim",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Nota 1 Rim",
+      "size": "1/3 F4 (11 x 21,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Nota 1 Rim",
+      "size": "1/3 F4 (11 x 21,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Nota 1 Rim",
+      "size": "1/3 F4 (11 x 21,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Nota 1 Rim",
+      "size": "1/2 F4 (16,5 x 21,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Nota 1 Rim",
+      "size": "1/2 F4 (16,5 x 21,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Nota 1 Rim",
+      "size": "1/2 F4 (16,5 x 21,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Nota 1 Rim",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Nota 1 Rim",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Nota 1 Rim",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kwitansi",
+      "size": "1/3 F4 (11 x 21,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kwitansi",
+      "size": "1/3 F4 (11 x 21,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kwitansi",
+      "size": "1/3 F4 (11 x 21,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kwitansi",
+      "size": "1/2 F4 (16,5 x 21,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kwitansi",
+      "size": "1/2 F4 (16,5 x 21,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kwitansi",
+      "size": "1/2 F4 (16,5 x 21,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kwitansi",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kwitansi",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kwitansi",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Surat Jalan",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Surat Jalan",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Surat Jalan",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Surat Jalan",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Surat Jalan",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Surat Jalan",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Surat Jalan",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Surat Jalan",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Surat Jalan",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Form/Blangko",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Form/Blangko",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Form/Blangko",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Form/Blangko",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Form/Blangko",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Form/Blangko",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Form/Blangko",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Form/Blangko",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Form/Blangko",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Lembar Ujian/Soal",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Lembar Ujian/Soal",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Lembar Ujian/Soal",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Lembar Ujian/Soal",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Lembar Ujian/Soal",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Lembar Ujian/Soal",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Lembar Pengumuman",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Lembar Pengumuman",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Lembar Pengumuman",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Lembar Pengumuman",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Lembar Pengumuman",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Lembar Pengumuman",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Lembar Pengumuman",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Lembar Pengumuman",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Lembar Pengumuman",
+      "size": "A3 (29,7 x 42 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Bookmark/Pembatas Buku",
+      "size": "5 x 15 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Bookmark/Pembatas Buku",
+      "size": "5 x 15 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Bookmark/Pembatas Buku",
+      "size": "5 x 15 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Bookmark/Pembatas Buku",
+      "size": "5 x 18 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Bookmark/Pembatas Buku",
+      "size": "5 x 18 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Bookmark/Pembatas Buku",
+      "size": "5 x 18 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Bookmark/Pembatas Buku",
+      "size": "5 x 20 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Bookmark/Pembatas Buku",
+      "size": "5 x 20 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Bookmark/Pembatas Buku",
+      "size": "5 x 20 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Tent Card/Display Meja",
+      "size": "10 x 21 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Tent Card/Display Meja",
+      "size": "10 x 21 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Tent Card/Display Meja",
+      "size": "10 x 21 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Tent Card/Display Meja",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Tent Card/Display Meja",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Tent Card/Display Meja",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Nomor Meja",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Nomor Meja",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Nomor Meja",
+      "size": "A6 (10,5 x 14,8 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Nomor Meja",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Nomor Meja",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Nomor Meja",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Map Folder",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Map Folder",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Map Folder",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Map Folder",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Map Folder",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Map Folder",
+      "size": "F4 (21,5 x 33 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Pas Foto",
+      "size": "2 x 3 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Pas Foto",
+      "size": "2 x 3 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Pas Foto",
+      "size": "2 x 3 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Pas Foto",
+      "size": "3 x 4 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Pas Foto",
+      "size": "3 x 4 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Pas Foto",
+      "size": "3 x 4 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Pas Foto",
+      "size": "4 x 6 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Pas Foto",
+      "size": "4 x 6 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Pas Foto",
+      "size": "4 x 6 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Foto",
+      "size": "3R (8,9 x 12,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Foto",
+      "size": "3R (8,9 x 12,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Foto",
+      "size": "3R (8,9 x 12,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Foto",
+      "size": "4R (10,2 x 15,2 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Foto",
+      "size": "4R (10,2 x 15,2 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Foto",
+      "size": "4R (10,2 x 15,2 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Foto",
+      "size": "5R (12,7 x 17,8 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Foto",
+      "size": "5R (12,7 x 17,8 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Foto",
+      "size": "5R (12,7 x 17,8 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "A5 (14,8 x 21 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "A4 (21 x 29,7 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "A3+ (31,5 x 47,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "Custom (maks. 31,5 x 47,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "Custom (maks. 31,5 x 47,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Kemasan Produk (Lembaran)",
+      "size": "Custom (maks. 31,5 x 47,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Sleeve/Belly Band",
+      "size": "5 x 21 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Sleeve/Belly Band",
+      "size": "5 x 21 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Sleeve/Belly Band",
+      "size": "5 x 21 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Sleeve/Belly Band",
+      "size": "7 x 29,7 cm",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Sleeve/Belly Band",
+      "size": "7 x 29,7 cm",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Sleeve/Belly Band",
+      "size": "7 x 29,7 cm",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Sleeve/Belly Band",
+      "size": "Custom (maks. 31,5 x 47,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Sleeve/Belly Band",
+      "size": "Custom (maks. 31,5 x 47,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Sleeve/Belly Band",
+      "size": "Custom (maks. 31,5 x 47,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "Paper Bag (Lembaran)",
+      "size": "Custom (maks. 31,5 x 47,5 cm)",
+      "qty": "1-100 lembar",
+      "price": 10000.0
+    },
+    {
+      "kind": "Paper Bag (Lembaran)",
+      "size": "Custom (maks. 31,5 x 47,5 cm)",
+      "qty": "101-500 lembar",
+      "price": 20000.0
+    },
+    {
+      "kind": "Paper Bag (Lembaran)",
+      "size": "Custom (maks. 31,5 x 47,5 cm)",
+      "qty": "501-1000 lembar",
+      "price": 30000.0
+    },
+    {
+      "kind": "ATURAN TAMBAHAN",
+      "size": "Ukuran salah satu sisi < 5 cm",
+      "qty": "Tambahan per pekerjaan",
+      "price": "Rp.5.000"
+    }
+  ],
+  "bookRates": {
+    "oneSideA3": 6000,
+    "twoSideA3": 9000,
+    "laminationPerSideA3": 3000
+  },
+  "priceSource": {
+    "file": "HARGA CETAK A3+ (1).xlsx",
+    "sheet": "HARGA CETAK",
+    "headerRows": [
+      1,
+      2
+    ],
+    "dataStartsAtRow": 3,
+    "columns": {
+      "keyword": "A",
+      "material": "B",
+      "size": "C",
+      "oneSide_1to25": "D",
+      "oneSide_over25": "E",
+      "twoSide_1to25": "F",
+      "twoSide_over25": "G"
+    }
+  }
+}

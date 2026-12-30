@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kalkulator Cetak — Idin Printing Solution</title>
+  <style>
+    :root {
+      --brand: #6d3bb8;
+      --brand2: #51258f;
+      --ink: #1d2a40;
+      --muted: #65738a;
+      --line: #dce3ec;
+      --bg: #f5f8fc;
+      --panel: #fff;
+      --soft: #eee8fa;
+      --blue: #1769d2
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      font: 15px/1.45 Inter, Arial, sans-serif;
+      color: var(--ink)
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 28px;
+      background: #fff;
+      border-bottom: 1px solid var(--line)
+    }
+
+    .logo-img {
+      width: 150px;
+      height: auto;
+      max-height: 76px;
+      object-fit: contain;
+      display: block
+    }
+
+    .brand {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--brand)
+    }
+
+    .sub {
+      color: var(--muted);
+      font-size: 13px
+    }
+
+    .pill {
+      margin-left: auto;
+      border: 1px solid var(--line);
+      background: white;
+      padding: 9px 14px;
+      border-radius: 30px;
+      color: #526176;
+      font-size: 12px
+    }
+
+    .wrap {
+      max-width: 1450px;
+      margin: auto;
+      padding: 26px 28px
+    }
+
+    .intro h1 {
+      font-size: 32px;
+      margin: 0 0 4px;
+      font-weight: 650;
+      letter-spacing: -1px
+    }
+
+    .intro p {
+      margin: 0;
+      color: var(--muted)
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 22px 0
+    }
+
+    .cat {
+      border: 1px solid var(--line);
+      background: white;
+      border-radius: 16px;
+      padding: 18px 12px;
+      min-height: 92px;
+      cursor: pointer;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 15px
+    }
+
+    .cat span {
+      display: block;
+      font-size: 24px;
+      margin-bottom: 6px
+    }
+
+    .cat.active {
+      background: var(--brand);
+      color: white;
+      border-color: var(--brand);
+      box-shadow: 0 5px 14px #6d3bb833
+    }
+
+    .link {
+      text-align: right;
+      color: var(--brand);
+      font-weight: 700;
+      margin: -2px 0 18px
+    }
+
+    .customer {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      margin-bottom: 18px
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 7px
+    }
+
+    .input,
+    select {
+      width: 100%;
+      border: 1px solid #ccd5e0;
+      border-radius: 10px;
+      padding: 12px;
+      background: white;
+      color: var(--ink);
+      font: inherit;
+      min-height: 44px
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 1.25fr .9fr;
+      gap: 18px;
+      align-items: start
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px
+    }
+
+    .card h2 {
+      font-size: 21px;
+      margin: 0 0 3px;
+      font-weight: 650
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 13px
+    }
+
+    .fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px 14px;
+      margin-top: 22px
+    }
+
+    .unit {
+      position: relative
+    }
+
+    .unit small {
+      position: absolute;
+      right: 10px;
+      bottom: 12px;
+      background: #eef2f7;
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #65738a;
+      font-size: 10px
+    }
+
+    .estimate {
+      background: #edf5ff;
+      border: 1px solid #dceafa;
+      border-radius: 18px;
+      padding: 24px;
+      position: sticky;
+      top: 15px
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .5px;
+      color: #63758b
+    }
+
+    .price {
+      font-size: 36px;
+      color: var(--brand);
+      font-weight: 850;
+      margin: 7px 0
+    }
+
+    .line {
+      border-top: 1px solid #d5e0ed;
+      margin: 18px 0
+    }
+
+    .detail {
+      border: 1px solid #d4deeb;
+      border-radius: 11px;
+      padding: 12px;
+      margin: 10px 0;
+      color: #45617e;
+      font-size: 13px
+    }
+
+    .btn {
+      width: 100%;
+      border: 0;
+      border-radius: 10px;
+      padding: 13px;
+      background: var(--brand);
+      color: white;
+      font-weight: 800;
+      font-size: 14px;
+      cursor: pointer;
+      margin-top: 10px
+    }
+
+    .btn.secondary {
+      background: transparent;
+      color: #52677e;
+      border: 1px solid #cbd8e5
+    }
+
+    .note {
+      font-size: 11px;
+      color: #65738a;
+      margin-top: 12px
+    }
+
+    .highlight {
+      background: #f0f4ff;
+      border: 1px solid #d9e1f0;
+      border-left: 3px solid #f09b36;
+      border-radius: 12px;
+      padding: 13px;
+      margin-top: 14px
+    }
+
+    .highlight strong {
+      color: var(--brand);
+      display: block;
+      font-size: 18px
+    }
+
+    .result {
+      font-size: 13px;
+      color: #50647c;
+      white-space: pre-wrap
+    }
+
+    .hidden {
+      display: none !important
+    }
+
+    .queueitem {
+      padding: 8px 0;
+      border-bottom: 1px solid #dce3ec
+    }
+
+    .queueitem:last-child {
+      border-bottom: 0
+    }
+
+    .queueitem button {
+      float: right;
+      border: 0;
+      background: #fee;
+      color: #a33;
+      border-radius: 6px;
+      padding: 3px 7px;
+      cursor: pointer
+    }
+
+    .foot {
+      text-align: center;
+      color: #8994a5;
+      font-size: 11px;
+      padding: 26px
+    }
+
+    .source {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 15px;
+      margin-top: 14px;
+      font-size: 12px
+    }
+
+    .source a {
+      background: var(--brand);
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-weight: 700
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img class="logo-img" src="./logo-idin.webp" alt="Logo Idin Printing Solution">
+    <div>
+      <div class="brand">IDIN PRINTING SOLUTION</div>
+      <div class="sub">Kalkulator Harga Cetak</div>
+    </div>
+    <div class="pill">Cetak cepat, bisa satuan</div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <h1 id="pageTitle">Mau cetak apa?</h1>
+      <p id="pageSubtitle">Pilih jenis cetakan, isi detail, lalu hitung harganya.</p>
+    </section>
+
+    <div class="categories">
+      <button class="cat active" data-cat="a3"><span>♧</span>Cetak A3+</button>
+      <button class="cat" data-cat="book"><span>▤</span>Buku / Modul</button>
+      <button class="cat" data-cat="cal"><span>▦</span>Kalender</button>
+    </div>
+
+    <div id="customerArea">
+      <section class="customer">
+        <div class="field">
+          <label>Nama pelanggan (opsional)</label>
+          <input id="customer" class="input" placeholder="Nama pelanggan">
+        </div>
+        <div class="field">
+          <label>PIC Idin Printing (opsional)</label>
+          <input id="pic" class="input" placeholder="Ketik nama staf">
+        </div>
+      </section>
+    </div>
+
+    <section id="a3View">
+      <div class="layout">
+        <section class="card">
+          <h2>Detail Cetakan</h2>
+          <div class="muted">Cetak A3+ · Pilih bahan dan finishing</div>
+
+          <div class="fields">
+            <div class="field">
+              <label>Bahan</label>
+              <select id="paper"></select>
+            </div>
+
+            <div class="field">
+              <label>Sisi cetak</label>
+              <select id="side">
+                <option value="one">Full color — 1 sisi</option>
+                <option value="two">Full color — 2 sisi</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Jumlah lembar A3+</label>
+              <input id="qty" class="input" type="number" min="1" step="1" value="1">
+            </div>
+
+            <div class="field">
+              <label>Laminasi</label>
+              <select id="a3Lam">
+                <option value="none">Tanpa laminasi</option>
+                <option value="doff1">Doff 1 sisi</option>
+                <option value="doff2">Doff 2 sisi</option>
+                <option value="glossy1">Glossy 1 sisi</option>
+                <option value="glossy2">Glossy 2 sisi</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Cutting</label>
+              <select id="a3Cut">
+                <option value="none">Tanpa Cutting</option>
+                <option value="kisscut">Cutting Kisscut — Rp5.000/lembar</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="a3Queue" class="highlight" style="display:none">
+            <div class="eyebrow">DAFTAR ORDER</div>
+            <div id="a3QueueItems" class="result"></div>
+          </div>
+
+          <div id="a3Validation" class="note"
+            style="background:#fff2e8;border:1px solid #f1d1b9;color:#92502b;padding:10px;border-radius:9px">
+            Pilih bahan dan spesifikasi cetak, lalu hitung harga.
+          </div>
+
+          <button class="btn" id="a3Add">＋ Tambah Order</button>
+          <button class="btn" id="a3Calc" style="background:#1769d2">Hitung Harga</button>
+        </section>
+
+        <aside class="estimate">
+          <div class="eyebrow">RINCIAN HARGA</div>
+          <h2>Cetak A3+</h2>
+          <div class="muted" style="margin-top:24px">Total harga jual</div>
+          <div class="price" id="total">—</div>
+          <div class="muted" id="unitPrice">Tekan Hitung Harga untuk melihat estimasi.</div>
+          <div class="line"></div>
+
+          <details class="detail">
+            <summary><b>Rincian perhitungan</b></summary>
+            <div id="breakdown" class="result" style="margin-top:10px">Belum dihitung.</div>
+          </details>
+
+          <button class="btn secondary" id="copy">Salin Rincian WhatsApp</button>
+
+          <details class="detail">
+            <summary><b>Pratinjau pesan pelanggan</b></summary>
+            <div id="preview" class="result" style="margin-top:10px"></div>
+          </details>
+
+          <div class="note">ⓘ Harga cetak seluruh bahan mengikuti sheet "Harga Cetak" pada file Excel referensi Idin
+            Printing Solution.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="bookView" class="hidden">
+      <div class="layout">
+        <section class="card">
+          <h2>Spesifikasi Buku / Modul</h2>
+          <div class="muted">Halaman isi tidak termasuk cover. Tarif cetak menggunakan lembar A3.</div>
+
+          <div class="fields">
+            <div class="field">
+              <label>Ukuran buku</label>
+              <select id="bookSize">
+                <option value="A6">A6 · 10,5 × 14,8 cm</option>
+                <option value="A5" selected>A5 · 14,8 × 21 cm</option>
+                <option value="B5">B5 · 17,6 × 25 cm</option>
+                <option value="A4">A4 · 21 × 29,7 cm</option>
+                <option value="A3+">A3+ · 32,5 × 48,7 cm</option>
+                <option value="custom">Custom manual</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Jumlah pesanan</label>
+              <div class="unit">
+                <input id="bookQty" class="input" type="number" min="1" value="10" placeholder="Jumlah pesanan (pcs)">
+                <small>pcs</small>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Jumlah halaman isi</label>
+              <div class="unit">
+                <input id="bookPages" class="input" type="number" min="1" value="20" placeholder="Jumlah halaman (hal)">
+                <small>hal</small>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Cetak isi</label>
+              <select id="bookPrintSide">
+                <option value="one">Full color — 1 sisi</option>
+                <option value="two" selected>Full color — 2 sisi</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Bahan isi</label>
+              <select id="bookPaper"></select>
+            </div>
+
+            <div class="field">
+              <label>Bahan cover</label>
+              <select id="coverPaper"></select>
+            </div>
+
+            <div class="field">
+              <label>Halaman cover</label>
+              <select id="coverPages">
+                <option value="4" selected>Ya, termasuk 4 halaman cover</option>
+                <option value="0">Tidak, isi saja</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Cetak cover</label>
+              <select id="coverPrintSide">
+                <option value="one" selected>Full color — 1 sisi</option>
+                <option value="two">Full color — 2 sisi</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Laminasi cover</label>
+              <select id="bookLam">
+                <option value="0">Tanpa laminasi</option>
+                <option value="1">Doff — sisi luar</option>
+                <option value="2">Doff — dua sisi</option>
+                <option value="1">Glossy — sisi luar</option>
+                <option value="2">Glossy — dua sisi</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Finishing jilid</label>
+              <select id="bookBinding">
+                <option value="none">Tanpa jilid</option>
+                <option value="spiral">Spiral — Rp5.000/buku</option>
+                <option value="hot">Lem panas — tarif belum dikonfirmasi</option>
+                <option value="staple">Jilid klep tengah — Rp600/buku</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="highlight">
+            <div class="eyebrow">TARIF IDIN</div>
+            <div class="muted">Cetak A3 1 sisi Rp6.000 · 2 sisi Rp9.000 · Laminasi A3 Rp1.500 per lembar per sisi
+              (minimum Rp15.000 per sisi).</div>
+          </div>
+
+          <button class="btn" id="bookCalc">↻ Cek Hasil Kalkulasi</button>
+        </section>
+
+        <aside class="estimate">
+          <div class="eyebrow">ESTIMASI HARGA</div>
+          <h2>Buku / Modul</h2>
+          <div class="muted" style="margin-top:24px">Total penawaran</div>
+          <div class="price" id="bookTotal">Rp 0</div>
+          <div class="muted" id="bookUnit">Isi spesifikasi lalu cek kalkulasi</div>
+          <div class="line"></div>
+
+          <details class="detail" open>
+            <summary><b>Rincian perhitungan</b></summary>
+            <div id="bookBreakdown" class="result" style="margin-top:10px">Belum dihitung.</div>
+          </details>
+
+          <button class="btn secondary" id="bookCopy">Salin penawaran WhatsApp</button>
+
+          <details class="detail">
+            <summary><b>Pratinjau pesan pelanggan</b></summary>
+            <div id="bookPreview" class="result" style="margin-top:10px"></div>
+          </details>
+
+          <div class="note">ⓘ Tarif lem panas perlu konfirmasi.</div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="source">
+      <div>
+        <b>Sumber harga: Database Idin Printing Solution</b><br>
+        <span class="muted">Tarif cetak dan finishing berdasarkan file harga yang diunggah.</span>
+      </div>
+      <span style="font-size:11px;color:var(--muted)">PT Addiin Global Solusi</span>
+    </div>
+
+    <div class="foot">© Idin Printing Solution · PT Addiin Global Solusi</div>
+  </main>
+
+  <script>
+    let DB, last = '', a3Orders = [];
+    const rp = n => 'Rp ' + Math.round(n).toLocaleString('id-ID');
+
+    fetch('./prices.json')
+      .then(r => {
+        if (!r.ok) throw Error('prices.json tidak ditemukan');
+        return r.json();
+      })
+      .then(d => {
+        DB = d;
+        init();
+      })
+      .catch(e => {
+        document.getElementById('total').textContent = 'Data harga gagal dimuat';
+        console.error(e);
+      });
+
+    function paperLabel(x) {
+      const n = x.name;
+      const m = n.match(/^Artpaper\s*(\d+)/i); if (m) return `Art Paper ${m[1]} gsm`;
+      const c = n.match(/^Art Carton\s*(\d+)/i); if (c) return `Art Carton ${c[1]} gsm`;
+      if (/^Long Paper$/i.test(n)) return 'Longpaper AC 210 gsm';
+      if (/^Hvs\s*80/i.test(n)) return 'HVS 80 gsm';
+      return n.replace(/^Stciker/i, 'Sticker').replace(/^Karton Tik$/i, 'Karton Tik');
+    }
+
+    function init() {
+      const p = document.querySelector('#paper');
+      DB.papers.forEach((x, i) => p.add(new Option(paperLabel(x), i)));
+      p.value = '0';
+      document.querySelector('#a3Lam').addEventListener('change', updateA3Note);
+      updateA3Note();
+
+      ['bookPaper', 'coverPaper'].forEach(id => {
+        const el = document.getElementById(id);
+        DB.papers.forEach(x => el.add(new Option(paperLabel(x), x.name)));
+      });
+    }
+
+    function updateA3Note() {
+      const v = document.querySelector('#a3Lam').value;
+      const el = document.querySelector('#a3Validation');
+      if (v === 'none') return;
+      const sides = v.endsWith('2') ? 2 : 1;
+      el.textContent = `Laminasi ${v.startsWith('doff') ? 'doff' : 'glossy'} ${sides} sisi. Tarif Rp1.500 per lembar A3 per sisi, minimum Rp15.000 per sisi untuk 1–10 lembar.`;
+    }
+
+    function getA3Order() {
+      const qty = Math.max(1, parseInt(document.querySelector('#qty').value) || 1);
+      const paper = DB.papers[+document.querySelector('#paper').value];
+      const side = document.querySelector('#side').value;
+      const lam = document.querySelector('#a3Lam').value;
+      const cut = document.querySelector('#a3Cut').value;
+      return { qty, paper, source: 'idin', side, lam, cut };
+    }
+
+    function priceA3(o) {
+      const large = o.qty > 25;
+      let printRate = 0, printLabel = '';
+      printRate = o.side === 'one'
+        ? (large ? o.paper.oneLarge : o.paper.oneSmall)
+        : (large ? o.paper.twoLarge : o.paper.twoSmall);
+
+      printLabel = `Cetak ${paperLabel(o.paper)}`;
+      if (printRate == null) throw Error(`Tarif ${o.paper.name} untuk cetak 2 sisi belum tersedia.`);
+
+      const print = printRate * o.qty;
+      let lamCost = 0, lamLabel = 'Tanpa laminasi';
+
+      if (o.lam !== 'none') {
+        const type = o.lam.startsWith('doff')
+          ? 'Laminasi Doff'
+          : 'Laminasi Glossy';
+
+        const sides = o.lam.endsWith('2') ? 2 : 1;
+
+        // Hitung total sisi laminasi
+        const totalSides = o.qty * sides;
+
+        // Minimum 10 sisi = Rp15.000
+        lamCost = Math.max(totalSides, 10) * 1500;
+
+        lamLabel = `${type} ${sides} sisi`;
+      }
+
+      const kissRate = DB.finishing.find(x => x.name === 'Cutting Sticker')?.price || 5000;
+      const cutCost = o.cut === 'kisscut' ? kissRate * o.qty : 0;
+      const subtotal = print + lamCost + cutCost;
+      const total = subtotal;
+
+      return { ...o, printRate, print, printLabel, lamCost, lamLabel, cutCost, subtotal, total };
+    }
+
+    function renderA3Queue() {
+      const box = document.querySelector('#a3Queue');
+      const list = document.querySelector('#a3QueueItems');
+
+      box.style.display = a3Orders.length ? 'block' : 'none';
+      list.innerHTML = '';
+
+      a3Orders.forEach((o, i) => {
+        const d = document.createElement('div');
+        d.className = 'queueitem';
+        d.innerHTML = `<b>${i + 1}. Cetak A3+</b><button type="button" data-remove="${i}">Hapus</button><div>${o.qty} lembar · ${paperLabel(o.paper)} · ${rp(o.total)}</div>`;
+        list.appendChild(d);
+      });
+
+      list.querySelectorAll('[data-remove]').forEach(b => b.onclick = () => {
+        a3Orders.splice(+b.dataset.remove, 1);
+        renderA3Queue();
+      });
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    document.querySelector('#a3Add').onclick = () => {
+      if (!DB) return;
+      try {
+        const raw = getA3Order();
+        if (!raw) return;
+        const priced = priceA3(raw);
+        a3Orders.push(priced);
+        renderA3Queue();
+        document.querySelector('#a3Validation').textContent = `Order ${a3Orders.length} ditambahkan. Tambahkan order berikutnya atau tekan Hitung Harga.`;
+        document.querySelector('#total').textContent = '—';
+        document.querySelector('#unitPrice').textContent = `${a3Orders.length} order dalam daftar`;
+      } catch (e) {
+        alert(e.message);
+      }
+    };
+
+    function calcA3() {
+      if (!DB) return;
+      try {
+        let orders = a3Orders.slice();
+
+        if (!orders.length) {
+          const raw = getA3Order();
+          if (!raw) return;
+          orders = [priceA3(raw)];
+        }
+
+        const total = orders.reduce((a, o) => a + o.total, 0);
+        const subtotal = orders.reduce((a, o) => a + o.subtotal, 0);
+
+        const details = orders.map((o, i) => [
+          `ORDER ${i + 1}: Cetak A3+`,
+          `Bahan: ${paperLabel(o.paper)}`,
+          `Jumlah: ${o.qty} lembar A3+`,
+          `Cetak: ${o.side === 'one' ? 'Full color 1 sisi' : 'Full color 2 sisi'} · ${rp(o.printRate)}/lembar = ${rp(o.print)}`,
+          `Laminasi: ${o.lamLabel} = ${rp(o.lamCost)}`,
+          `Cutting: ${o.cut === 'kisscut' ? 'Cutting Kisscut' : 'Tanpa cutting'} = ${rp(o.cutCost)}`,
+          `Subtotal: ${rp(o.subtotal)}`,
+          `Total order: ${rp(o.total)}`
+        ].join('\n')).join('\n\n');
+
+        document.querySelector('#total').textContent = rp(total);
+        document.querySelector('#unitPrice').textContent = `${orders.length} order · subtotal ${rp(subtotal)}`;
+        document.querySelector('#breakdown').textContent = details + `\n\nTOTAL PENAWARAN: ${rp(total)}`;
+
+        const name = document.querySelector('#customer').value || 'Pelanggan';
+        const pic = document.querySelector('#pic').value;
+
+        last = `Halo ${name}, berikut rincian penawaran Cetak A3+ dari Idin Printing Solution${pic ? ' (PIC: ' + pic + ')' : ''}:\n\n${details}\n\nTOTAL PENAWARAN: ${rp(total)}\n\nHarga dapat berubah setelah pemeriksaan file dan konfirmasi spesifikasi.`;
+
+        document.querySelector('#preview').textContent = last;
+        document.querySelector('#a3Validation').textContent = '✓ Hasil kalkulasi berhasil diperbarui.';
+      } catch (e) {
+        alert(e.message);
+      }
+    }
+
+    document.querySelector('#a3Calc').onclick = calcA3;
+
+    document.querySelector('#copy').onclick = () => {
+      if (!last) calcA3();
+      if (last) {
+        navigator.clipboard.writeText(last)
+          .then(() => document.querySelector('#copy').textContent = '✓ Tersalin')
+          .catch(() => alert(last));
+      }
+    };
+
+    // Formula Buku/Modul Idin — tarif dasar terkonfirmasi dan database harga Excel.
+    const bookRates = { one: 6000, two: 9000, lam: 1500 };
+    let bookLast = '';
+
+    function bookCalc() {
+      const size = document.querySelector('#bookSize').value;
+      const qty = Math.max(1, parseInt(document.querySelector('#bookQty').value) || 1);
+      const pages = Math.max(1, parseInt(document.querySelector('#bookPages').value) || 1);
+
+      const printSide = document.querySelector('#bookPrintSide').value;
+      const coverPages = +document.querySelector('#coverPages').value;
+      const coverSide = document.querySelector('#coverPrintSide').value;
+      const lamSides = +document.querySelector('#bookLam').value;
+
+      if (size === 'custom') {
+        alert('Ukuran Custom manual belum dapat dihitung otomatis. Pilih A3+, A4, B5, A5, atau A6.');
+        return;
+      }
+
+      // Jumlah halaman isi tidak termasuk cover; kapasitas dihitung per lembar A3+.
+      const capacity = ({ A3: 1, 'A3+': 1, A4: 2, B5: 1, A5: 4, A6: 8 })[size] || 1;
+
+      const innerSheetsPerBook = Math.ceil(pages / (capacity * (printSide === 'two' ? 2 : 1)));
+      const innerSheets = innerSheetsPerBook * qty;
+      const innerCost = innerSheets * bookRates[printSide];
+
+      const coverSheetsPerBook = coverPages ? Math.ceil(coverPages / (capacity * (coverSide === 'two' ? 2 : 1))) : 0;
+      const coverSheets = coverSheetsPerBook * qty;
+      const coverCost = coverSheets * bookRates[coverSide];
+      const totalLaminationSides = coverSheets * lamSides;
+
+      const lamCost = (lamSides === 0 || coverSheets === 0)
+        ? 0
+        : Math.max(totalLaminationSides, 10) * 1500;
+
+      const binding = document.querySelector('#bookBinding').value;
+      const spiralRate = DB?.finishing?.find(x => x.name === 'Jilid Spiral')?.price ?? 5000;
+      const bindingCost = binding === 'spiral' ? qty * spiralRate : binding === 'staple' ? qty * 600 : 0;
+
+      const subtotal = innerCost + coverCost + lamCost + bindingCost;
+      const total = subtotal;
+      const fmt = n => rp(n);
+
+      const bindingLabel = {
+        none: 'Tanpa jilid',
+        spiral: 'Spiral',
+        hot: 'Lem panas (belum ada tarif final)',
+        staple: 'Jilid klep tengah'
+      }[binding];
+
+      const lamLabel = lamSides === 0
+        ? 'Tanpa laminasi'
+        : document.querySelector('#bookLam').selectedOptions[0].textContent;
+
+      const paperIn = document.querySelector('#bookPaper').value;
+      const paperCover = document.querySelector('#coverPaper').value;
+
+      const lines = [
+        `Ukuran: ${size} · Jumlah: ${qty} buku`,
+        `Halaman isi: ${pages} halaman/buku (cover dihitung terpisah)`,
+        `Bahan isi: ${paperIn} (tarif semua bahan sama)`,
+        `Cetak isi: ${printSide === 'two' ? 'Full color 2 sisi' : 'Full color 1 sisi'}`,
+        `Isi: ${innerSheetsPerBook} lembar A3/buku × ${qty} = ${innerSheets} lembar`,
+        `Tarif isi: ${fmt(bookRates[printSide])} per lembar A3`,
+        `Biaya cetak isi: ${fmt(innerCost)}`,
+        `Cover: ${coverPages ? `${coverPages} halaman cover; ${coverSheetsPerBook} lembar A3/buku × ${qty} = ${coverSheets} lembar` : 'Tidak termasuk cover'}`,
+        `Bahan cover: ${paperCover} (tarif semua bahan sama)`,
+        `Cetak cover: ${coverSide === 'two' ? 'Full color 2 sisi' : 'Full color 1 sisi'}`,
+        `Biaya cetak cover: ${fmt(coverCost)}`,
+        `Laminasi: ${lamLabel}`,
+        `Tarif laminasi: Rp1.500 per lembar A3 per sisi (minimum Rp15.000 per sisi untuk 1–10 lembar)`,
+        `Biaya laminasi: ${fmt(lamCost)}`,
+        `Finishing: ${bindingLabel}`,
+        `Biaya jilid: ${binding === 'hot' ? 'Belum dihitung — tarif lem panas perlu konfirmasi' : fmt(bindingCost)}`,
+        `Subtotal terhitung: ${fmt(subtotal)}`,
+        `TOTAL PENAWARAN SEMENTARA: ${fmt(total)}`,
+        binding === 'hot' ? 'CATATAN: Harga belum termasuk biaya lem panas.' : ''
+      ];
+
+      const detail = lines.filter(Boolean).join('\n');
+
+      document.querySelector('#bookTotal').textContent = fmt(total);
+      document.querySelector('#bookUnit').textContent = `${qty} buku × ${fmt(total / qty)} per buku`;
+      document.querySelector('#bookBreakdown').textContent = detail;
+
+      const cust = document.querySelector('#customer').value || 'Pelanggan';
+      bookLast = `Halo ${cust}, berikut estimasi Buku/Modul Idin Printing Solution:\n\n${detail}\n\nHarga bersifat estimasi dan perlu konfirmasi akhir.`;
+
+      document.querySelector('#bookPreview').textContent = bookLast;
+    }
+
+    document.querySelector('#bookCalc').onclick = bookCalc;
+
+    document.querySelector('#bookCopy').onclick = () => {
+      if (!bookLast) bookCalc();
+      navigator.clipboard.writeText(bookLast)
+        .then(() => document.querySelector('#bookCopy').textContent = '✓ Tersalin')
+        .catch(() => alert(bookLast));
+    };
+
+    function switchCat(cat) {
+      document.querySelectorAll('.cat').forEach(b => b.classList.toggle('active', b.dataset.cat === cat));
+      document.querySelector('#a3View').classList.toggle('hidden', cat !== 'a3');
+      document.querySelector('#bookView').classList.toggle('hidden', cat !== 'book');
+      document.querySelector('#customerArea').classList.remove('hidden');
+
+      document.querySelector('#pageTitle').textContent = cat === 'book' ? 'Kalkulator Buku / Modul' : 'Mau cetak apa?';
+      document.querySelector('#pageSubtitle').textContent = cat === 'book'
+        ? 'Hitung estimasi biaya produksi buku dan modul menggunakan tarif Idin.'
+        : 'Pilih jenis cetakan, isi detail, lalu hitung harganya.';
+    }
+
+    document.querySelectorAll('.cat').forEach(b => b.onclick = () => switchCat(b.dataset.cat));
+  </script>
+</body>
+
+</html>
